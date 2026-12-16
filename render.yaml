@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: reel-agent
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      # You type these three in the Render dashboard. They are never stored in the repo.
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: ACCESS_PASSWORD
+        sync: false
+      - key: LLM_ORDER
+        value: gemini,groq,claude

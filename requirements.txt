@@ -1,0 +1,7 @@
+flask>=3.0
+gunicorn>=22.0
+playwright==1.49.0
+requests>=2.31
+edge-tts>=6.1
+Pillow>=10.1
+python-dotenv>=1.0
